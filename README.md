@@ -16,3 +16,14 @@ The Jupyter Notebook contains code that reads each dataset from a \data folder i
 Each section of the notebook produces and presents the data used in the paper. The code is intended to be run sequentially to follow the pipeline outlined in the paper. There is a .to_csv call to write to csv the finalized dataset after the data preparation pipeline is complete.
 
 All required libraries are listed in import statements throughout the code and can be added with pip commands.
+
+AI Use Statement (recreated here from the paper):
+No AI was used in the writing of this paper. Occasional use
+of Claude AI was used for three purposes during coding:
+(1) to process large datasets and produce a set of lists used
+in mapping values, (2) to save time for printing confusion
+matrix results, and (3) to correct errors in human written
+code used in merging datasets and producing charts. All
+three instances are documented in comments in the experi-
+ment code and are well within the 20% AI code maximum
+requirements.
